@@ -1,0 +1,1 @@
+Here will be detailed the structure of the database.
