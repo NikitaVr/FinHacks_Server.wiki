@@ -19,6 +19,7 @@ type: POST
 request data{
 username: "Joe"
 }
+
 response data {
 amount: "25.00$"
 }
