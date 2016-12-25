@@ -6,7 +6,7 @@ type: POST
 
 request data {
 
-username: "Joe"
+username: "Joe",
 
 password: "bestpassword"
 
@@ -35,3 +35,21 @@ amount: "25.00$"
 type: POST
 
 request data
+
+{
+
+senderUserName: "Joe",
+
+receiverUserName: "Bob",
+
+amount: "12.00$"
+
+}
+
+response data
+
+{
+
+success: "True/False"
+
+}
