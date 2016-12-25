@@ -5,23 +5,33 @@ Here is a description of how each endpoint on the server is expected to function
 type: POST
 
 request data {
+
 username: "Joe"
+
 password: "bestpassword"
+
 }
 
 response data {
+
 successStatus: "True/False"
+
 }
 
 ### GET BALANCE
 type: POST
 
 request data{
+
 username: "Joe"
+
 }
 
 response data {
 amount: "25.00$"
 }
 
-###
+### MAKE TRANSACTION
+type: POST
+
+request data
