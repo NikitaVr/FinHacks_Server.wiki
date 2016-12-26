@@ -1,1 +1,1 @@
-![](https://lh4.googleusercontent.com/N0FbKv9j4C9E38oSar2ZHSThCvoLC_1mNX-f3YwIC_Nu1Dqbgs_ffLKTMxFrPJ6vweb-WHhJP4bX9kM=w1919-h1093)
+![Transaction Flow Diagram](https://lh4.googleusercontent.com/lxb6ZsdYFvtefh6fSLNU4sLyvL1NUQ5gXPy3BHiyuSAW45RXiZ2LHwiWOoKyxoDGaPczpvzxFdl4SQ8=w1920-h1045)
