@@ -4,6 +4,8 @@ Here is a description of how each endpoint on the server is expected to function
 ### USER LOGIN
 type: POST
 
+URL: FILL THIS IN
+
 request data {
 
 username: "Joe",
@@ -18,8 +20,23 @@ successStatus: "True/False"
 
 }
 
+### Sign Up
+type: POST
+
+URL: FILL THIS IN
+
+request data {
+
+username: "Joe",
+
+password: "bestpassword"
+
+}
+
 ### GET BALANCE
 type: POST
+
+URL: FILL THIS IN
 
 request data{
 
@@ -33,6 +50,8 @@ amount: "25.00$"
 
 ### MAKE TRANSACTION
 type: POST
+
+URL: FILL THIS IN
 
 request data
 
@@ -53,3 +72,27 @@ response data
 success: "True/False"
 
 }
+
+### GET KARMA
+TYPE: POST
+
+URL: FILL THIS IN
+
+request data
+
+{
+
+username: "Joe"
+
+}
+
+response data
+
+{
+
+upVotes: "43",
+
+downVotes: "5"
+
+}
+
