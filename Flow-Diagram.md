@@ -1,1 +1,1 @@
-![Transaction Flow Diagram](https://github.com/NikitaVr/FinHacks_Server/tree/master/Wiki/Images/Transaction_Flow_Diagram.png)
+![Transaction Flow Diagram](https://github.com/NikitaVr/FinHacks_Server/blob/master/Wiki/Images/Transaction_Flow_Diagram.png)
