@@ -1,1 +1,1 @@
-![Transaction Flow Diagram](https://lh4.googleusercontent.com/lxb6ZsdYFvtefh6fSLNU4sLyvL1NUQ5gXPy3BHiyuSAW45RXiZ2LHwiWOoKyxoDGaPczpvzxFdl4SQ8=w1920-h1045)
+[[https://github.com/NikitaVr/FinHacks_Server/tree/master/Wiki/Images/Transaction_Flow_Diagram.png]]
